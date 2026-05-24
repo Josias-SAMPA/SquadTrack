@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="noir">#111111</color>
+    <color name="jaune">#f0b429</color>
+    <color name="gris_bleu">#6a7a8a</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="fond">#F2F2F2</color>
+    <color name="gris_clair">#EAEAEA</color>
+    <color name="gris_texte">#888888</color>
+    <color name="rouge">#E24B4A</color>
 </resources>
